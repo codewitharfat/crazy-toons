@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crazy Animation Entertainment</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <style>
+        .cta-btn {
+            display: inline-block;
+            padding: 8px 30px 8px 60px;
+            font-size: 11px;
+            font-weight: 700;
+            border-radius: 50px;
+            color: #fff;
+            background-color: #016FAA;;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .d-block {
+            display: block;
+            font-size: 13px;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 16px;
+            left: 32px;
+            transform: translatey(-50%);
+            width: 50px;
+            height: 40px;
+            background-color: #E6E5E3;
+            animation: pulse 1.5s infinite;
+            clip-path: shape(from 50% 0%, hline to 100%, arc to 100% 0% of 0% 0% cw small rotate 0deg, vline to 0%, arc to 100% 0% of 0% 0% ccw small rotate 0deg, hline to 100%, arc to 100% 0% of 0% 0% cw small rotate 0deg, vline to 0%, arc to 90% 10% of 10% 10% cw small rotate 0deg, hline to 90%, arc to 40% 60% of 50% 50% ccw small rotate 0deg, vline to 90%, arc to 30% 100% of 10% 10% cw small rotate 0deg, hline to 20%, arc to 20% 100% of 0% 0% cw small rotate 0deg, vline to 0%, arc to 20% 0% of 0% 0% ccw small rotate 0deg, hline to 0%, arc to 0% 0% of 0% 0% cw small rotate 0deg, vline to 0%, arc to 0% 0% of 0% 0% cw small rotate 0deg, hline to 0%, arc to 0% 0% of 0% 0% ccw small rotate 0deg, vline to 0%, arc to 0% 0% of 0% 0% cw small rotate 0deg);
+
+            aspect-ratio: 1 / 1;
+
+        }
+
+        .cta-btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            transform: translatey(-50%);
+            width: 53px;
+            height: 100%;
+            border-radius: 0 0 50px 50px;
+            background-color: #E6E5E3;
+        }
+        
+        .cta-btn .icon {
+            position: absolute;
+            top: 50%;
+            left: 5px;
+            transform: translatey(-50%);
+            z-index: 1;
+            background-color: #0275b8;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+
+  <!-- ==============================
+       HEADER / NAVBAR SECTION
+  ================================= -->
+  <header id="mainHeader">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+      <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="#">
+          <img src="images/logo.png" alt="Crazy Animation Logo" class="header-logo" />
+        </a>
+
+        <!-- Hamburger Toggle (Mobile) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+          aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav Links + Call Button -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+          <!-- Centered Navigation -->
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="portfolio.html">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="clients.html">Client</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+
+          <!-- Call Button -->
+<button class="cta-btn">
+        CALL US NOW
+        <span class="d-block">+123 456 7890</span>
+        <span class="icon">
+            <i class="fa fa-phone-volume" style="font-size: 18px;"></i>
+        </span>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- END HEADER -->
+
+
+
+<!-- ══════════════ HERO BANNER ══════════════ -->
+<section class="about-hero-section">
+  <!-- BACKGROUND: replace src with your jungle/underwater scene image -->
+  <img class="about-hero-bg-img" src="images/portfolio-about-hero-bg.png" alt="Portfolio Hero"/>
+
+
+  <div class="about-hero-page-title">Portfolio</div>
+</section>
+
+
+<!-- ══════════════ VIDEO PLAYER ══════════════ -->
+<section class="video-section">
+  <div class="container">
+    <div class="video-player-wrap">
+
+      <!-- Screen -->
+      <div class="video-screen" id="videoScreen">
+
+        <!--
+          VIDEO SOURCE: replace src with your actual video file path
+          e.g. src="videos/portfolio-reel.mp4"
+          Poster image (shown before play): replace poster with your thumbnail
+          e.g. poster="images/video-poster.jpg"
+        -->
+        <video id="mainVideo" preload="metadata" poster="images/video-poster.jpg">
+          <source src="videos/portfolio-reel.mp4" type="video/mp4"/>
+          Your browser does not support the video tag.
+        </video>
+
+        <!-- Centre play/pause overlay -->
+        <div class="play-center-btn" id="playCenterBtn">
+          <i class="fas fa-play" id="playCenterIcon"></i>
+        </div>
+
+      </div>
+
+      <!-- Controls Bar -->
+      <div class="video-controls">
+
+        <!-- Play / Pause -->
+        <button class="ctrl-btn" id="playPauseBtn" title="Play / Pause">
+          <i class="fas fa-play" id="playPauseIcon"></i>
+        </button>
+
+        <!-- Skip Back -->
+        <button class="ctrl-btn" id="skipBackBtn" title="Skip Back 10s">
+          <i class="fas fa-step-backward"></i>
+        </button>
+
+        <!-- Skip Forward -->
+        <button class="ctrl-btn" id="skipFwdBtn" title="Skip Forward 10s">
+          <i class="fas fa-step-forward"></i>
+        </button>
+
+        <!-- Progress bar -->
+        <div class="progress-wrap" id="progressWrap">
+          <div class="progress-fill" id="progressFill"></div>
+          <div class="progress-thumb" id="progressThumb"></div>
+        </div>
+
+        <!-- Time -->
+        <div class="time-display" id="timeDisplay">0:00 / 0:00</div>
+
+        <!-- Volume -->
+        <button class="ctrl-btn volume-btn" id="volumeBtn" title="Mute / Unmute">
+          <i class="fas fa-volume-up" id="volumeIcon"></i>
+        </button>
+
+        <!-- Settings -->
+        <button class="ctrl-btn settings-btn" id="settingsBtn" title="Settings">
+          <i class="fas fa-cog"></i>
+        </button>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ==============================
+       FOOTER SECTION
+  ================================= -->
+  <footer id="contact" class="footer-section">
+    <!-- Footer background image set via CSS -->
+    <div class="footer-overlay">
+      <div class="container">
+
+        <div class="row align-items-start pt-5 pb-4 g-4">
+
+          <!-- LEFT: Circular Logo -->
+          <div class="col-lg-4 col-md-12 text-center text-lg-start d-flex justify-content-center justify-content-lg-start">
+            <div class="footer-logo-wrap">
+              <img src="./images/footer-logo.png" alt="Crazy Animation Logo" class="footer-logo-img" />
+            </div>
+          </div>
+
+          <!-- CENTER: Quick Links -->
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <h5 class="footer-heading">Quick Links</h5>
+            <ul class="footer-links list-unstyled">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="portfolio.html">Portfolio</a></li>
+              <li><a href="clients.html">Clients</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- RIGHT: Contact Info -->
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <h5 class="footer-heading">Contact us</h5>
+            <ul class="footer-contact list-unstyled">
+              <li>
+                <i class="fa fa-phone me-2"></i>
+                <span>+123 456 7890</span>
+              </li>
+              <li>
+                <i class="fa fa-envelope me-2"></i>
+                <span>crazyanimation@gmail.com</span>
+              </li>
+              <li>
+                <i class="fa fa-map-marker-alt me-2"></i>
+                <span>96/76, NSC Bose Road, Tollygunge,<br />Kolkata - 700040, West Bengal</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Bottom Copyright Bar -->
+        <div class="footer-bottom text-center py-3">
+          <p class="mb-0">Copyright &copy; 2025 Crazy Animation.com. All Rights Reserved.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+
+
+  <!-- Bootstrap 5 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+<script>
+  const video         = document.getElementById('mainVideo');
+  const videoScreen   = document.getElementById('videoScreen');
+  const playPauseBtn  = document.getElementById('playPauseBtn');
+  const playPauseIcon = document.getElementById('playPauseIcon');
+  const playCenterBtn = document.getElementById('playCenterBtn');
+  const playCenterIcon= document.getElementById('playCenterIcon');
+  const progressWrap  = document.getElementById('progressWrap');
+  const progressFill  = document.getElementById('progressFill');
+  const progressThumb = document.getElementById('progressThumb');
+  const timeDisplay   = document.getElementById('timeDisplay');
+  const volumeBtn     = document.getElementById('volumeBtn');
+  const volumeIcon    = document.getElementById('volumeIcon');
+  const skipBackBtn   = document.getElementById('skipBackBtn');
+  const skipFwdBtn    = document.getElementById('skipFwdBtn');
+
+  /* ── helpers ── */
+  function formatTime(s) {
+    const m = Math.floor(s / 60);
+    const sec = Math.floor(s % 60);
+    return m + ':' + (sec < 10 ? '0' : '') + sec;
+  }
+
+  function syncPlayState() {
+    if (video.paused) {
+      playPauseIcon.className  = 'fas fa-play';
+      playCenterIcon.className = 'fas fa-play';
+      videoScreen.classList.remove('playing');
+    } else {
+      playPauseIcon.className  = 'fas fa-pause';
+      playCenterIcon.className = 'fas fa-pause';
+      videoScreen.classList.add('playing');
+    }
+  }
+
+  /* ── play / pause ── */
+  function togglePlay() {
+    video.paused ? video.play() : video.pause();
+  }
+  playPauseBtn.addEventListener('click', togglePlay);
+  videoScreen.addEventListener('click', togglePlay);
+  video.addEventListener('play',  syncPlayState);
+  video.addEventListener('pause', syncPlayState);
+  video.addEventListener('ended', syncPlayState);
+
+  /* ── progress ── */
+  video.addEventListener('timeupdate', () => {
+    if (!video.duration) return;
+    const pct = (video.currentTime / video.duration) * 100;
+    progressFill.style.width  = pct + '%';
+    progressThumb.style.left  = pct + '%';
+    timeDisplay.textContent   = formatTime(video.currentTime) + ' / ' + formatTime(video.duration);
+  });
+
+  video.addEventListener('loadedmetadata', () => {
+    timeDisplay.textContent = '0:00 / ' + formatTime(video.duration);
+  });
+
+  /* ── seek on progress bar click / drag ── */
+  let isDragging = false;
+
+  function seekTo(e) {
+    const rect = progressWrap.getBoundingClientRect();
+    const x    = Math.max(0, Math.min(e.clientX - rect.left, rect.width));
+    const pct  = x / rect.width;
+    video.currentTime = pct * video.duration;
+  }
+
+  progressWrap.addEventListener('mousedown', (e) => { isDragging = true; seekTo(e); });
+  document.addEventListener('mousemove',     (e) => { if (isDragging) seekTo(e); });
+  document.addEventListener('mouseup',       ()  => { isDragging = false; });
+  progressWrap.addEventListener('touchstart', (e) => { isDragging = true; seekTo(e.touches[0]); }, { passive: true });
+  document.addEventListener('touchmove',     (e) => { if (isDragging) seekTo(e.touches[0]); }, { passive: true });
+  document.addEventListener('touchend',      ()  => { isDragging = false; });
+
+  /* ── skip ── */
+  skipBackBtn.addEventListener('click', () => { video.currentTime = Math.max(0, video.currentTime - 10); });
+  skipFwdBtn.addEventListener('click',  () => { video.currentTime = Math.min(video.duration, video.currentTime + 10); });
+
+  /* ── volume / mute ── */
+  volumeBtn.addEventListener('click', () => {
+    video.muted = !video.muted;
+    volumeIcon.className = video.muted ? 'fas fa-volume-mute' : 'fas fa-volume-up';
+  });
+
+  /* ── settings (placeholder) ── */
+  document.getElementById('settingsBtn').addEventListener('click', () => {
+    alert('Settings: playback speed and quality options can be added here.');
+  });
+</script>
+</body>
+</html>

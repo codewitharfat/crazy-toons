@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crazy Animation Entertainment</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <style>
+        .cta-btn {
+            display: inline-block;
+            padding: 8px 30px 8px 60px;
+            font-size: 11px;
+            font-weight: 700;
+            border-radius: 50px;
+            color: #fff;
+            background-color: #016FAA;;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .d-block {
+            display: block;
+            font-size: 13px;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 16px;
+            left: 32px;
+            transform: translatey(-50%);
+            width: 50px;
+            height: 40px;
+            background-color: #E6E5E3;
+            animation: pulse 1.5s infinite;
+            clip-path: shape(from 50% 0%, hline to 100%, arc to 100% 0% of 0% 0% cw small rotate 0deg, vline to 0%, arc to 100% 0% of 0% 0% ccw small rotate 0deg, hline to 100%, arc to 100% 0% of 0% 0% cw small rotate 0deg, vline to 0%, arc to 90% 10% of 10% 10% cw small rotate 0deg, hline to 90%, arc to 40% 60% of 50% 50% ccw small rotate 0deg, vline to 90%, arc to 30% 100% of 10% 10% cw small rotate 0deg, hline to 20%, arc to 20% 100% of 0% 0% cw small rotate 0deg, vline to 0%, arc to 20% 0% of 0% 0% ccw small rotate 0deg, hline to 0%, arc to 0% 0% of 0% 0% cw small rotate 0deg, vline to 0%, arc to 0% 0% of 0% 0% cw small rotate 0deg, hline to 0%, arc to 0% 0% of 0% 0% ccw small rotate 0deg, vline to 0%, arc to 0% 0% of 0% 0% cw small rotate 0deg);
+
+            aspect-ratio: 1 / 1;
+
+        }
+
+        .cta-btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            transform: translatey(-50%);
+            width: 53px;
+            height: 100%;
+            border-radius: 0 0 50px 50px;
+            background-color: #E6E5E3;
+        }
+        
+        .cta-btn .icon {
+            position: absolute;
+            top: 50%;
+            left: 5px;
+            transform: translatey(-50%);
+            z-index: 1;
+            background-color: #0275b8;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+@media (min-width: 576px) and (max-width: 767px) {
+        .align-items-center {
+    align-items: center !important;
+    gap: 84px !important;
+}
+}
+    </style>
+</head>
+<body>
+
+  <!-- ==============================
+       HEADER / NAVBAR SECTION
+  ================================= -->
+  <header id="mainHeader">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+      <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="#">
+          <img src="images/logo.png" alt="Crazy Animation Logo" class="header-logo" />
+        </a>
+
+        <!-- Hamburger Toggle (Mobile) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+          aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav Links + Call Button -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+          <!-- Centered Navigation -->
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="portfolio.html">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="clients.html">Client</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+
+          <!-- Call Button -->
+<button class="cta-btn">
+        CALL US NOW
+        <span class="d-block">+123 456 7890</span>
+        <span class="icon">
+            <i class="fa fa-phone-volume" style="font-size: 18px;"></i>
+        </span>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- END HEADER -->
+
+
+  <!-- ==============================
+       HERO / BANNER SECTION
+  ================================= -->
+  <section id="hero">
+    <img src="images/hero-banner.png" alt="Kicko and Super Speedo Banner" class="img-fluid w-100 hero-banner" />
+  </section>
+  <!-- END HERO -->
+
+
+  <!-- ==============================
+       ABOUT SECTION
+  ================================= -->
+  <section id="about" class="about-section py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+
+        <!-- Left: Text Content -->
+        <div class="col-lg-7 col-md-12">
+          <p class="about-subtitle">About Us</p>
+          <h2 class="about-heading">ENTERTAINING THE WORLD FOR<br class="d-none d-md-block" /> OVER FIVE YEARS</h2>
+          <p class="about-text">
+            Crazy Animation Entertainment is an animation house that focuses on 2D animation projects. We provide end to end animated content to businesses and institutions alike. Our unwavering dedication to producing quality work has secured us a reputation as one of the finest companies in the industry. We have produced countless episodes of animated content for an impressive roster of clients, having created media for ATCHOO, TIK TAK TALL, Little Singham, Gotraal, Roll no 21, Keymon Ache, Bajangi, bapu, Ganesha, Titio and more.
+          </p>
+          <p class="about-text">
+            We provide a full service approach to animation. Beginning with animatic storyboard, moving through to concept art, before going into bg and layout, then we lay out the 2D animation and FX and after that taking the project into the final comp and rendering stage.
+          </p>
+          <p class="about-text">
+            Our production pipeline is one of the most rigorous studios in the industry and due to this we pride ourselves on producing content right on time. While smaller animation houses may suffer with deadlines, Crazy Animation gets the work done on time and without any need for extensions. Our clients are some of the best production houses in the world and we work hard to meet their standards every single day. No matter what the requirements, Crazy Animation is up to the task.
+          </p>
+        </div>
+
+        <!-- Right: Image -->
+        <div class="col-lg-5 col-md-12">
+          <img src="images/about-image.png" alt="Atchoo Animation" class="img-fluid about-img rounded-3" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END ABOUT -->
+
+
+  <!-- ==============================
+       PORTFOLIO SECTION
+  ================================= -->
+  <section id="portfolio" class="portfolio-section py-5">
+    <div class="container-fluid px-0">
+
+      <h2 class="section-heading text-center mb-4">Our Portfolio</h2>
+
+      <!-- Portfolio Grid Row 1 -->
+      <div class="row g-0 portfolio-row">
+        <div class="col-12 portfolio-item">
+          <img src="images/portfolio-1.png" alt="Portfolio Item 1" class="img-fluid portfolio-img" />
+        </div>
+      </div>
+
+      <!-- Portfolio Grid Row 2 -->
+      <div class="row g-0 portfolio-row">
+        <div class="col-12 portfolio-item">
+          <img src="images/portfolio-2.png" alt="Portfolio Item 4" class="img-fluid portfolio-img" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- END PORTFOLIO -->
+
+
+  <!-- ==============================
+       CLIENTS SECTION
+  ================================= -->
+  <section id="clients" class="clients-section py-5">
+    <div class="container">
+
+      <h2 class="section-heading text-center mb-5">Our Clients</h2>
+
+      <div class="row justify-content-center align-items-center g-4">
+
+        <!-- Client 1 -->
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="client-box d-flex align-items-center justify-content-center">
+            <img src="images/client-1.png" alt="Atchoo" class="img-fluid client-logo" />
+          </div>
+        </div>
+
+        <!-- Client 2 -->
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="client-box d-flex align-items-center justify-content-center">
+            <img src="images/client-2.png" alt="Toonz Media Group" class="img-fluid client-logo" />
+          </div>
+        </div>
+
+        <!-- Client 3 -->
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="client-box d-flex align-items-center justify-content-center">
+            <img src="images/client-3.png" alt="Reliance Animation" class="img-fluid client-logo" />
+          </div>
+        </div>
+
+        <!-- Client 4 -->
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="client-box d-flex align-items-center justify-content-center">
+            <img src="images/client-4.png" alt="Nickelodeon Animation Studio" class="img-fluid client-logo" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END CLIENTS -->
+
+
+  <!-- ==============================
+       TESTIMONIALS SECTION
+  ================================= -->
+  <section id="testimonials" class="testimonials-section py-5">
+    <div class="container">
+
+      <h2 class="section-heading text-center mb-5">Testimonials</h2>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Testimonial 1 -->
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="testimonial-item">
+            <img src="images/testimonial-1.png" alt="Testimonial - Larissa Cermi" class="img-fluid testimonial-img" />
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="testimonial-item">
+            <img src="images/testimonial-2.png" alt="Testimonial - Luke Cermi" class="img-fluid testimonial-img" />
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="testimonial-item">
+            <img src="images/testimonial-3.png" alt="Testimonial - Andrew Niven" class="img-fluid testimonial-img" />
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="testimonial-item">
+            <img src="images/testimonial-4.png" alt="Testimonial - Darin Faizal" class="img-fluid testimonial-img" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- END TESTIMONIALS -->
+
+
+  <!-- ==============================
+       FOOTER SECTION
+  ================================= -->
+  <footer id="contact" class="footer-section">
+    <!-- Footer background image set via CSS -->
+    <div class="footer-overlay">
+      <div class="container">
+
+        <div class="row align-items-start pt-5 pb-4 g-4">
+
+          <!-- LEFT: Circular Logo -->
+          <div class="col-lg-4 col-md-12 text-center text-lg-start d-flex justify-content-center justify-content-lg-start">
+            <div class="footer-logo-wrap">
+              <img src="./images/footer-logo.png" alt="Crazy Animation Logo" class="footer-logo-img" />
+            </div>
+          </div>
+
+          <!-- CENTER: Quick Links -->
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <h5 class="footer-heading">Quick Links</h5>
+            <ul class="footer-links list-unstyled">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="portfolio.html">Portfolio</a></li>
+              <li><a href="clients.html">Clients</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- RIGHT: Contact Info -->
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <h5 class="footer-heading">Contact us</h5>
+            <ul class="footer-contact list-unstyled">
+              <li>
+                <i class="fa fa-phone me-2"></i>
+                <span>+123 456 7890</span>
+              </li>
+              <li>
+                <i class="fa fa-envelope me-2"></i>
+                <span>crazyanimation@gmail.com</span>
+              </li>
+              <li>
+                <i class="fa fa-map-marker-alt me-2"></i>
+                <span>96/76, NSC Bose Road, Tollygunge,<br />Kolkata - 700040, West Bengal</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Bottom Copyright Bar -->
+        <div class="footer-bottom text-center py-3">
+          <p class="mb-0">Copyright &copy; 2025 Crazy Animation.com. All Rights Reserved.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+
+
+  <!-- Bootstrap 5 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
